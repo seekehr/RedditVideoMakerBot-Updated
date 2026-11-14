@@ -1,4 +1,7 @@
 #!/usr/bin/env python
+import utils.http_session
+import utils.transport
+import utils.session
 import math
 import sys
 import time
